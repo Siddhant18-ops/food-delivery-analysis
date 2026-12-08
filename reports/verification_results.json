@@ -1,0 +1,310 @@
+{
+  "overall_kpis": {
+    "total_clean_orders": 5986,
+    "unique_restaurants": 35,
+    "unique_partners": 150,
+    "avg_delivery_time_min": 43,
+    "median_delivery_time_min": 40.7,
+    "on_time_rate_pct": 48.08,
+    "delayed_rate_pct": 51.92,
+    "avg_restaurant_rating": 4.23,
+    "avg_delivery_rating": 4.18,
+    "rating_coverage_pct": 93.13,
+    "extreme_delay_count": 76
+  },
+  "five_restaurant_verification": [
+    {
+      "restaurant_id": "REST_001",
+      "restaurant_name": "Spice Route Kitchen",
+      "city": "Bengaluru",
+      "total_orders": 181,
+      "rated_orders": 165,
+      "avg_delivery_time_min": 43.23,
+      "avg_restaurant_rating": 4.45,
+      "on_time_rate_pct": 51.38,
+      "verified_match": true
+    },
+    {
+      "restaurant_id": "REST_002",
+      "restaurant_name": "Namma Dosa House",
+      "city": "Bengaluru",
+      "total_orders": 175,
+      "rated_orders": 166,
+      "avg_delivery_time_min": 40.03,
+      "avg_restaurant_rating": 4.56,
+      "on_time_rate_pct": 62.29,
+      "verified_match": true
+    },
+    {
+      "restaurant_id": "REST_003",
+      "restaurant_name": "Wok & Roll Express",
+      "city": "Bengaluru",
+      "total_orders": 175,
+      "rated_orders": 155,
+      "avg_delivery_time_min": 45.59,
+      "avg_restaurant_rating": 4.02,
+      "on_time_rate_pct": 39.43,
+      "verified_match": true
+    },
+    {
+      "restaurant_id": "REST_004",
+      "restaurant_name": "Pizza Craft Studio",
+      "city": "Bengaluru",
+      "total_orders": 162,
+      "rated_orders": 153,
+      "avg_delivery_time_min": 45.66,
+      "avg_restaurant_rating": 4.33,
+      "on_time_rate_pct": 44.44,
+      "verified_match": true
+    },
+    {
+      "restaurant_id": "REST_005",
+      "restaurant_name": "Coastal Curry Co.",
+      "city": "Bengaluru",
+      "total_orders": 169,
+      "rated_orders": 157,
+      "avg_delivery_time_min": 45.87,
+      "avg_restaurant_rating": 4.19,
+      "on_time_rate_pct": 36.09,
+      "verified_match": true
+    }
+  ],
+  "top_10_restaurants": [
+    {
+      "rank": 1,
+      "restaurant_id": "REST_027",
+      "restaurant_name": "Kothrud Filter Cafe",
+      "city": "Pune",
+      "cuisine_type": "South Indian",
+      "total_orders": 169,
+      "avg_delivery_time_min": 37.26,
+      "avg_restaurant_rating": 4.62,
+      "on_time_rate_pct": 63.31,
+      "composite_score": 77.74
+    },
+    {
+      "rank": 2,
+      "restaurant_id": "REST_002",
+      "restaurant_name": "Namma Dosa House",
+      "city": "Bengaluru",
+      "cuisine_type": "South Indian",
+      "total_orders": 175,
+      "avg_delivery_time_min": 40.03,
+      "avg_restaurant_rating": 4.56,
+      "on_time_rate_pct": 62.29,
+      "composite_score": 76.28
+    },
+    {
+      "rank": 3,
+      "restaurant_id": "REST_009",
+      "restaurant_name": "Juhu Street Chaat",
+      "city": "Mumbai",
+      "cuisine_type": "Street Food",
+      "total_orders": 189,
+      "avg_delivery_time_min": 39.19,
+      "avg_restaurant_rating": 4.33,
+      "on_time_rate_pct": 58.2,
+      "composite_score": 72.92
+    },
+    {
+      "rank": 4,
+      "restaurant_id": "REST_019",
+      "restaurant_name": "Jubilee Dosa Corner",
+      "city": "Hyderabad",
+      "cuisine_type": "South Indian",
+      "total_orders": 163,
+      "avg_delivery_time_min": 40.11,
+      "avg_restaurant_rating": 4.47,
+      "on_time_rate_pct": 53.99,
+      "composite_score": 72.88
+    },
+    {
+      "rank": 5,
+      "restaurant_id": "REST_006",
+      "restaurant_name": "Bombay Burger Club",
+      "city": "Mumbai",
+      "cuisine_type": "Fast Food",
+      "total_orders": 166,
+      "avg_delivery_time_min": 40.82,
+      "avg_restaurant_rating": 4.47,
+      "on_time_rate_pct": 52.41,
+      "composite_score": 72.26
+    },
+    {
+      "rank": 6,
+      "restaurant_id": "REST_018",
+      "restaurant_name": "Nizam's Royal Biryani",
+      "city": "Hyderabad",
+      "cuisine_type": "North Indian",
+      "total_orders": 158,
+      "avg_delivery_time_min": 43.45,
+      "avg_restaurant_rating": 4.64,
+      "on_time_rate_pct": 47.47,
+      "composite_score": 71.95
+    },
+    {
+      "rank": 7,
+      "restaurant_id": "REST_034",
+      "restaurant_name": "Secunderabad Meals",
+      "city": "Hyderabad",
+      "cuisine_type": "South Indian",
+      "total_orders": 167,
+      "avg_delivery_time_min": 41.02,
+      "avg_restaurant_rating": 4.37,
+      "on_time_rate_pct": 54.49,
+      "composite_score": 71.84
+    },
+    {
+      "rank": 8,
+      "restaurant_id": "REST_011",
+      "restaurant_name": "Saffron Tandoor",
+      "city": "Mumbai",
+      "cuisine_type": "North Indian",
+      "total_orders": 169,
+      "avg_delivery_time_min": 42.91,
+      "avg_restaurant_rating": 4.63,
+      "on_time_rate_pct": 46.15,
+      "composite_score": 71.56
+    },
+    {
+      "rank": 9,
+      "restaurant_id": "REST_001",
+      "restaurant_name": "Spice Route Kitchen",
+      "city": "Bengaluru",
+      "cuisine_type": "North Indian",
+      "total_orders": 181,
+      "avg_delivery_time_min": 43.23,
+      "avg_restaurant_rating": 4.45,
+      "on_time_rate_pct": 51.38,
+      "composite_score": 71.27
+    },
+    {
+      "rank": 10,
+      "restaurant_id": "REST_023",
+      "restaurant_name": "Koregaon Crust",
+      "city": "Pune",
+      "cuisine_type": "Italian",
+      "total_orders": 197,
+      "avg_delivery_time_min": 42.48,
+      "avg_restaurant_rating": 4.42,
+      "on_time_rate_pct": 51.27,
+      "composite_score": 71.09
+    }
+  ],
+  "delay_causes_summary": [
+    {
+      "primary_delay_cause": "Traffic Congestion",
+      "delayed_orders": 1544,
+      "share_of_delays_pct": 49.68,
+      "avg_delivery_time_min": 53.36,
+      "avg_prep_time_min": 15.71,
+      "avg_distance_km": 5.45
+    },
+    {
+      "primary_delay_cause": "Severe Weather",
+      "delayed_orders": 1142,
+      "share_of_delays_pct": 36.74,
+      "avg_delivery_time_min": 53.78,
+      "avg_prep_time_min": 15.15,
+      "avg_distance_km": 5.54
+    },
+    {
+      "primary_delay_cause": "Batched Deliveries",
+      "delayed_orders": 143,
+      "share_of_delays_pct": 4.6,
+      "avg_delivery_time_min": 52.62,
+      "avg_prep_time_min": 16.24,
+      "avg_distance_km": 5.68
+    },
+    {
+      "primary_delay_cause": "Kitchen Prep Delay",
+      "delayed_orders": 112,
+      "share_of_delays_pct": 3.6,
+      "avg_delivery_time_min": 49.31,
+      "avg_prep_time_min": 19.88,
+      "avg_distance_km": 6.15
+    },
+    {
+      "primary_delay_cause": "Long Distance",
+      "delayed_orders": 82,
+      "share_of_delays_pct": 2.64,
+      "avg_delivery_time_min": 57.94,
+      "avg_prep_time_min": 14.24,
+      "avg_distance_km": 12.99
+    },
+    {
+      "primary_delay_cause": "Peak Hour Load",
+      "delayed_orders": 52,
+      "share_of_delays_pct": 1.67,
+      "avg_delivery_time_min": 65.71,
+      "avg_prep_time_min": 13.36,
+      "avg_distance_km": 6.82
+    },
+    {
+      "primary_delay_cause": "Operational / Other",
+      "delayed_orders": 33,
+      "share_of_delays_pct": 1.06,
+      "avg_delivery_time_min": 73.57,
+      "avg_prep_time_min": 12.96,
+      "avg_distance_km": 6.81
+    }
+  ],
+  "weather_impact": [
+    {
+      "weather_condition": "Stormy",
+      "orders": 528,
+      "avg_delivery_time_min": 54.03,
+      "delayed_rate_pct": 85.61
+    },
+    {
+      "weather_condition": "Rainy",
+      "orders": 1127,
+      "avg_delivery_time_min": 47.81,
+      "delayed_rate_pct": 69.57
+    },
+    {
+      "weather_condition": "Fog",
+      "orders": 408,
+      "avg_delivery_time_min": 45.58,
+      "delayed_rate_pct": 58.09
+    },
+    {
+      "weather_condition": "Cloudy",
+      "orders": 1470,
+      "avg_delivery_time_min": 41,
+      "delayed_rate_pct": 45.85
+    },
+    {
+      "weather_condition": "Sunny",
+      "orders": 2453,
+      "avg_delivery_time_min": 39.18,
+      "delayed_rate_pct": 39.18
+    }
+  ],
+  "traffic_impact": [
+    {
+      "traffic_density": "Jam",
+      "orders": 990,
+      "avg_delivery_time_min": 53.02,
+      "delayed_rate_pct": 88.89
+    },
+    {
+      "traffic_density": "High",
+      "orders": 1962,
+      "avg_delivery_time_min": 45.92,
+      "delayed_rate_pct": 63.81
+    },
+    {
+      "traffic_density": "Medium",
+      "orders": 1896,
+      "avg_delivery_time_min": 39.7,
+      "delayed_rate_pct": 37.71
+    },
+    {
+      "traffic_density": "Low",
+      "orders": 1138,
+      "avg_delivery_time_min": 34.74,
+      "delayed_rate_pct": 22.93
+    }
+  ]
+}

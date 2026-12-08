@@ -1,0 +1,109 @@
+// ============================================================================
+// Project 19: Food Delivery Analysis
+// File: dax_measures.dax
+// Purpose: Complete DAX measure library for Power BI Desktop
+// ============================================================================
+
+// --- Core Order & Volume KPIs ---
+Total Orders =
+COUNTROWS ( FACT_ORDERS )
+
+Total Revenue =
+SUM ( FACT_ORDERS[order_amount] )
+
+Average Order Value =
+AVERAGE ( FACT_ORDERS[order_amount] )
+
+// --- Delivery Time KPIs ---
+Avg Delivery Time (min) =
+AVERAGE ( FACT_ORDERS[delivery_time_min] )
+
+Median Delivery Time (min) =
+MEDIAN ( FACT_ORDERS[delivery_time_min] )
+
+Avg Delivery Time Excl Outliers (min) =
+CALCULATE (
+    AVERAGE ( FACT_ORDERS[delivery_time_min] ),
+    FACT_ORDERS[is_extreme_delay] = 0
+)
+
+Avg Prep Time (min) =
+AVERAGE ( FACT_ORDERS[prep_time_min] )
+
+// --- SLA & Delay Metrics ---
+Delayed Orders =
+CALCULATE (
+    COUNTROWS ( FACT_ORDERS ),
+    FACT_ORDERS[is_delayed_sla] = 1
+)
+
+Extreme Delay Orders (>120 min) =
+CALCULATE (
+    COUNTROWS ( FACT_ORDERS ),
+    FACT_ORDERS[is_extreme_delay] = 1
+)
+
+On-Time Delivery Rate % =
+DIVIDE (
+    [Total Orders] - [Delayed Orders],
+    [Total Orders],
+    0
+)
+
+Delayed Order Rate % =
+DIVIDE (
+    [Delayed Orders],
+    [Total Orders],
+    0
+)
+
+Share of Total Delays % =
+DIVIDE (
+    [Delayed Orders],
+    CALCULATE ( [Delayed Orders], ALLSELECTED ( FACT_ORDERS[primary_delay_cause] ) ),
+    0
+)
+
+// --- Rating KPIs (NULL-safe; missing ratings excluded automatically) ---
+Avg Restaurant Rating =
+AVERAGE ( FACT_ORDERS[restaurant_rating] )
+
+Avg Delivery Rating =
+AVERAGE ( FACT_ORDERS[delivery_rating] )
+
+Rated Orders =
+COUNT ( FACT_ORDERS[restaurant_rating] )
+
+Rating Coverage % =
+DIVIDE (
+    [Rated Orders],
+    [Total Orders],
+    0
+)
+
+// --- Restaurant Composite Score & Dynamic Top 10 Ranking ---
+Restaurant Composite Score =
+VAR _RatingScore = DIVIDE ( COALESCE ( [Avg Restaurant Rating], 0 ), 5, 0 ) * 100
+VAR _OnTimeScore = [On-Time Delivery Rate %] * 100
+VAR _SpeedScore  = MAX ( 0, 100 - [Avg Delivery Time (min)] )
+RETURN
+    ROUND (
+        0.50 * _RatingScore + 0.30 * _OnTimeScore + 0.20 * _SpeedScore,
+        2
+    )
+
+Restaurant Rank =
+IF (
+    [Total Orders] >= 20,
+    RANKX (
+        FILTER (
+            ALLSELECTED ( DIM_RESTAURANT[restaurant_name] ),
+            [Total Orders] >= 20
+        ),
+        [Restaurant Composite Score],
+        ,
+        DESC,
+        DENSE
+    ),
+    BLANK ()
+)

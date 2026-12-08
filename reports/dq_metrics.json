@@ -1,0 +1,13 @@
+{
+  "raw_row_count": 6120,
+  "exact_duplicate_orders_removed": 85,
+  "near_duplicate_orders_removed": 35,
+  "impossible_delivery_times_removed": 14,
+  "clean_valid_orders": 5986,
+  "invalid_restaurant_ratings_nullified": 40,
+  "invalid_delivery_ratings_nullified": 0,
+  "missing_restaurant_ratings_final": 411,
+  "missing_delivery_ratings_final": 325,
+  "extreme_delay_orders_gt_120_min": 76,
+  "delayed_sla_orders_gt_40_min": 3108
+}
