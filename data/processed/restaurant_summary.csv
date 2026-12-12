@@ -1,36 +1,36 @@
 restaurant_id,restaurant_name,city,cuisine_type,price_tier,total_orders,avg_delivery_time_min,median_delivery_time_min,avg_prep_time_min,avg_restaurant_rating,avg_delivery_rating,rated_orders,delayed_orders,extreme_delay_orders,total_revenue,on_time_rate_pct,delayed_rate_pct,rating_coverage_pct,composite_score
-REST_027,Kothrud Filter Cafe,Pune,South Indian,Budget,169,37.26,35.4,9.4,4.62,4.25,160,62,1,42334.18,63.31,36.69,94.67,77.74
-REST_002,Namma Dosa House,Bengaluru,South Indian,Budget,175,40.03,37.8,10.98,4.56,4.21,166,66,3,42664.99,62.29,37.71,94.86,76.28
-REST_009,Juhu Street Chaat,Mumbai,Street Food,Budget,189,39.19,37.9,10.1,4.33,4.28,175,79,2,45416.54,58.2,41.8,92.59,72.92
-REST_019,Jubilee Dosa Corner,Hyderabad,South Indian,Budget,163,40.11,39.2,10.61,4.47,4.23,153,75,1,39573.74,53.99,46.01,93.87,72.88
-REST_006,Bombay Burger Club,Mumbai,Fast Food,Mid-Range,166,40.82,39,12.43,4.47,4.24,155,79,3,76790.27,52.41,47.59,93.37,72.26
-REST_018,Nizam's Royal Biryani,Hyderabad,North Indian,Mid-Range,158,43.45,41.35,15.31,4.64,4.2,151,83,2,75594.53,47.47,52.53,95.57,71.95
-REST_034,Secunderabad Meals,Hyderabad,South Indian,Budget,167,41.02,39.1,12.12,4.37,4.24,151,76,3,39695.17,54.49,45.51,90.42,71.84
-REST_011,Saffron Tandoor,Mumbai,North Indian,Premium,169,42.91,41.4,15.36,4.63,4.19,159,91,1,139218.52,46.15,53.85,94.08,71.56
-REST_001,Spice Route Kitchen,Bengaluru,North Indian,Mid-Range,181,43.23,39.8,14.13,4.45,4.14,165,88,4,84818.73,51.38,48.62,91.16,71.27
-REST_023,Koregaon Crust,Pune,Italian,Premium,197,42.48,39.6,16.3,4.42,4.18,186,96,0,153193.35,51.27,48.73,94.42,71.09
-REST_021,Charminar Kebabs,Hyderabad,North Indian,Budget,160,41.4,39.2,13.16,4.29,4.22,151,73,2,37443.04,54.37,45.63,94.38,70.93
-REST_016,Old Delhi Parathas,Delhi,North Indian,Budget,168,41.69,39.45,11.05,4.37,4.13,160,81,3,40229.46,51.79,48.21,95.24,70.9
-REST_029,MG Road Momo Spot,Bengaluru,Chinese,Budget,192,42.1,38.35,11.68,4.27,4.19,179,88,4,46716.57,54.17,45.83,93.23,70.53
-REST_024,FC Road Fast Bites,Pune,Fast Food,Budget,166,39.44,38.15,10.74,4.19,4.25,157,76,2,40041.78,54.22,45.78,94.58,70.28
-REST_025,Baner Bowl Co.,Pune,Asian,Mid-Range,155,44.62,41,14.51,4.41,4.19,141,82,3,71067.97,47.1,52.9,90.97,69.31
-REST_013,Capital Kebab House,Delhi,North Indian,Mid-Range,184,43.42,42.65,14.49,4.49,4.21,171,104,0,86166.66,43.48,56.52,92.93,69.26
-REST_031,Thane Tiffin Express,Mumbai,South Indian,Budget,176,42.12,38.15,11.18,3.96,4.16,156,74,5,41015.34,57.95,42.05,88.64,68.56
-REST_004,Pizza Craft Studio,Bengaluru,Italian,Premium,162,45.66,42.45,17.2,4.33,4.12,153,90,3,124919.31,44.44,55.56,94.44,67.5
-REST_008,Powai Pasta Bar,Mumbai,Italian,Premium,174,45.32,42.9,17.32,4.39,4.16,159,103,1,136298.77,40.8,59.2,91.38,67.08
-REST_012,Dragon Bowl,Mumbai,Chinese,Budget,163,40.75,38,13.05,3.83,4.23,152,72,3,39440.02,55.83,44.17,93.25,66.9
-REST_033,Rohini Roll Factory,Delhi,Fast Food,Budget,185,44.16,39.5,13.04,4.01,4.2,171,89,4,44176.96,51.89,48.11,92.43,66.83
-REST_035,Hinjewadi Healthy Bowls,Pune,Asian,Mid-Range,168,43.68,42.3,14.53,4.19,4.23,159,95,2,77855.94,43.45,56.55,94.64,66.2
-REST_015,Hauz Khas Bistro,Delhi,Italian,Mid-Range,167,45.52,42.3,15.35,4.2,4.18,156,93,3,75350.18,44.31,55.69,93.41,66.19
-REST_026,Viman Nagar Thali,Pune,North Indian,Budget,178,42.16,40.8,12.7,4.09,4.19,167,97,2,44004.03,45.51,54.49,93.82,66.12
+REST_027,Kothrud Filter Cafe,Pune,South Indian,Budget,169,37.26,35.4,9.4,4.62,4.25,160,62,1,42334.18,63.31,36.69,94.67,77.72
+REST_002,Namma Dosa House,Bengaluru,South Indian,Budget,175,40.03,37.8,10.98,4.56,4.21,166,66,3,42664.99,62.29,37.71,94.86,76.31
+REST_009,Juhu Street Chaat,Mumbai,Street Food,Budget,189,39.19,37.9,10.1,4.33,4.28,175,79,2,45416.54,58.2,41.8,92.59,72.94
+REST_019,Jubilee Dosa Corner,Hyderabad,South Indian,Budget,163,40.11,39.2,10.61,4.47,4.23,153,75,1,39573.74,53.99,46.01,93.87,72.85
+REST_006,Bombay Burger Club,Mumbai,Fast Food,Mid-Range,166,40.82,39.0,12.43,4.47,4.24,155,79,3,76790.27,52.41,47.59,93.37,72.23
+REST_018,Nizam's Royal Biryani,Hyderabad,North Indian,Mid-Range,158,43.45,41.35,15.31,4.64,4.2,151,83,2,75594.53,47.47,52.53,95.57,71.92
+REST_034,Secunderabad Meals,Hyderabad,South Indian,Budget,167,41.02,39.1,12.12,4.37,4.24,151,76,3,39695.17,54.49,45.51,90.42,71.87
+REST_011,Saffron Tandoor,Mumbai,North Indian,Premium,169,42.91,41.4,15.36,4.63,4.19,159,91,1,139218.52,46.15,53.85,94.08,71.6
+REST_001,Spice Route Kitchen,Bengaluru,North Indian,Mid-Range,181,43.23,39.8,14.13,4.45,4.14,165,88,4,84818.73,51.38,48.62,91.16,71.31
+REST_023,Koregaon Crust,Pune,Italian,Premium,197,42.48,39.6,16.3,4.42,4.18,186,96,0,153193.35,51.27,48.73,94.42,71.13
+REST_021,Charminar Kebabs,Hyderabad,North Indian,Budget,160,41.4,39.2,13.16,4.29,4.22,151,73,2,37443.04,54.37,45.62,94.38,70.94
+REST_016,Old Delhi Parathas,Delhi,North Indian,Budget,168,41.69,39.45,11.05,4.37,4.13,160,81,3,40229.46,51.79,48.21,95.24,70.87
+REST_029,MG Road Momo Spot,Bengaluru,Chinese,Budget,192,42.1,38.35,11.68,4.27,4.19,179,88,4,46716.57,54.17,45.83,93.23,70.52
+REST_024,FC Road Fast Bites,Pune,Fast Food,Budget,166,39.44,38.15,10.74,4.19,4.25,157,76,2,40041.78,54.22,45.78,94.58,70.23
+REST_013,Capital Kebab House,Delhi,North Indian,Mid-Range,184,43.42,42.65,14.49,4.49,4.21,171,104,0,86166.66,43.48,56.52,92.93,69.29
+REST_025,Baner Bowl Co.,Pune,Asian,Mid-Range,155,44.62,41.0,14.51,4.41,4.19,141,82,3,71067.97,47.1,52.9,90.97,69.29
+REST_031,Thane Tiffin Express,Mumbai,South Indian,Budget,176,42.12,38.15,11.18,3.96,4.16,156,74,5,41015.34,57.95,42.05,88.64,68.58
+REST_004,Pizza Craft Studio,Bengaluru,Italian,Premium,162,45.66,42.45,17.2,4.33,4.12,153,90,3,124919.31,44.44,55.56,94.44,67.45
+REST_008,Powai Pasta Bar,Mumbai,Italian,Premium,174,45.32,42.9,17.32,4.39,4.16,159,103,1,136298.77,40.8,59.2,91.38,67.06
+REST_012,Dragon Bowl,Mumbai,Chinese,Budget,163,40.75,38.0,13.05,3.83,4.23,152,72,3,39440.02,55.83,44.17,93.25,66.91
+REST_033,Rohini Roll Factory,Delhi,Fast Food,Budget,185,44.16,39.5,13.04,4.01,4.2,171,89,4,44176.96,51.89,48.11,92.43,66.84
+REST_015,Hauz Khas Bistro,Delhi,Italian,Mid-Range,167,45.52,42.3,15.35,4.2,4.18,156,93,3,75350.18,44.31,55.69,93.41,66.23
+REST_035,Hinjewadi Healthy Bowls,Pune,Asian,Mid-Range,168,43.68,42.3,14.53,4.19,4.23,159,95,2,77855.94,43.45,56.55,94.64,66.22
 REST_017,Gurgaon Grill Works,Delhi,Fast Food,Mid-Range,158,41.82,39.6,13.92,3.91,4.18,146,77,2,71220.44,51.27,48.73,92.41,66.12
-REST_014,Saket Sushi & Ramen,Delhi,Asian,Premium,177,46.72,47.6,19.39,4.54,4.15,157,122,0,136907.23,31.07,68.93,88.7,65.38
-REST_007,Marine Drive Biryani,Mumbai,North Indian,Mid-Range,156,45.34,41.95,16.16,4.12,4.15,149,90,2,74465.12,42.31,57.69,95.51,64.83
-REST_020,Gachibowli Noodle Hub,Hyderabad,Chinese,Mid-Range,179,42.74,41.6,14.41,3.99,4.18,173,100,0,79954.43,44.13,55.87,96.65,64.59
-REST_032,Dwarka Spice Box,Delhi,North Indian,Budget,153,41.7,40,13.22,3.75,4.26,141,76,1,38549.92,50.33,49.67,92.16,64.26
-REST_022,Deccan Spice Lounge,Hyderabad,South Indian,Premium,167,43.48,43.9,16.92,4.06,4.24,156,100,0,129243.45,40.12,59.88,93.41,63.94
-REST_005,Coastal Curry Co.,Bengaluru,Seafood,Premium,169,45.87,45,18.05,4.19,4.07,157,108,1,134791.03,36.09,63.91,92.9,63.55
-REST_003,Wok & Roll Express,Bengaluru,Chinese,Mid-Range,175,45.59,43.2,15.54,4.02,4.11,155,106,4,79866.48,39.43,60.57,88.57,62.91
-REST_028,Aundh Smokehouse,Pune,Fast Food,Premium,173,45.12,42.7,17.46,3.92,4.12,157,105,1,135966.68,39.31,60.69,90.75,61.97
-REST_030,Bellandur Bakehouse,Bengaluru,Italian,Mid-Range,181,42.79,41.8,15.96,3.65,4.14,176,101,1,84990.79,44.2,55.8,97.24,61.2
-REST_010,Malabar Coast Grill,Mumbai,Seafood,Premium,166,51.61,45.3,17.62,3.91,4.04,155,111,7,127427.49,33.13,66.87,93.37,58.72
+REST_026,Viman Nagar Thali,Pune,North Indian,Budget,178,42.16,40.8,12.7,4.09,4.19,167,97,2,44004.03,45.51,54.49,93.82,66.11
+REST_014,Saket Sushi & Ramen,Delhi,Asian,Premium,177,46.72,47.6,19.39,4.54,4.15,157,122,0,136907.23,31.07,68.93,88.7,65.37
+REST_007,Marine Drive Biryani,Mumbai,North Indian,Mid-Range,156,45.34,41.95,16.16,4.12,4.15,149,90,2,74465.12,42.31,57.69,95.51,64.87
+REST_020,Gachibowli Noodle Hub,Hyderabad,Chinese,Mid-Range,179,42.74,41.6,14.41,3.99,4.18,173,100,0,79954.43,44.13,55.87,96.65,64.63
+REST_032,Dwarka Spice Box,Delhi,North Indian,Budget,153,41.7,40.0,13.22,3.75,4.26,141,76,1,38549.92,50.33,49.67,92.16,64.24
+REST_022,Deccan Spice Lounge,Hyderabad,South Indian,Premium,167,43.48,43.9,16.92,4.06,4.24,156,100,0,129243.45,40.12,59.88,93.41,63.97
+REST_005,Coastal Curry Co.,Bengaluru,Seafood,Premium,169,45.87,45.0,18.05,4.19,4.07,157,108,1,134791.03,36.09,63.91,92.9,63.53
+REST_003,Wok & Roll Express,Bengaluru,Chinese,Mid-Range,175,45.59,43.2,15.54,4.02,4.11,155,106,4,79866.48,39.43,60.57,88.57,62.93
+REST_028,Aundh Smokehouse,Pune,Fast Food,Premium,173,45.12,42.7,17.46,3.92,4.12,157,105,1,135966.68,39.31,60.69,90.75,61.98
+REST_030,Bellandur Bakehouse,Bengaluru,Italian,Mid-Range,181,42.79,41.8,15.96,3.65,4.14,176,101,1,84990.79,44.2,55.8,97.24,61.25
+REST_010,Malabar Coast Grill,Mumbai,Seafood,Premium,166,51.61,45.3,17.62,3.91,4.04,155,111,7,127427.49,33.13,66.87,93.37,58.73

@@ -3,7 +3,7 @@
     "total_clean_orders": 5986,
     "unique_restaurants": 35,
     "unique_partners": 150,
-    "avg_delivery_time_min": 43,
+    "avg_delivery_time_min": 43.0,
     "median_delivery_time_min": 40.7,
     "on_time_rate_pct": 48.08,
     "delayed_rate_pct": 51.92,
@@ -80,7 +80,7 @@
       "avg_delivery_time_min": 37.26,
       "avg_restaurant_rating": 4.62,
       "on_time_rate_pct": 63.31,
-      "composite_score": 77.74
+      "composite_score": 77.72
     },
     {
       "rank": 2,
@@ -92,7 +92,7 @@
       "avg_delivery_time_min": 40.03,
       "avg_restaurant_rating": 4.56,
       "on_time_rate_pct": 62.29,
-      "composite_score": 76.28
+      "composite_score": 76.31
     },
     {
       "rank": 3,
@@ -104,7 +104,7 @@
       "avg_delivery_time_min": 39.19,
       "avg_restaurant_rating": 4.33,
       "on_time_rate_pct": 58.2,
-      "composite_score": 72.92
+      "composite_score": 72.94
     },
     {
       "rank": 4,
@@ -116,7 +116,7 @@
       "avg_delivery_time_min": 40.11,
       "avg_restaurant_rating": 4.47,
       "on_time_rate_pct": 53.99,
-      "composite_score": 72.88
+      "composite_score": 72.85
     },
     {
       "rank": 5,
@@ -128,7 +128,7 @@
       "avg_delivery_time_min": 40.82,
       "avg_restaurant_rating": 4.47,
       "on_time_rate_pct": 52.41,
-      "composite_score": 72.26
+      "composite_score": 72.23
     },
     {
       "rank": 6,
@@ -140,7 +140,7 @@
       "avg_delivery_time_min": 43.45,
       "avg_restaurant_rating": 4.64,
       "on_time_rate_pct": 47.47,
-      "composite_score": 71.95
+      "composite_score": 71.92
     },
     {
       "rank": 7,
@@ -152,7 +152,7 @@
       "avg_delivery_time_min": 41.02,
       "avg_restaurant_rating": 4.37,
       "on_time_rate_pct": 54.49,
-      "composite_score": 71.84
+      "composite_score": 71.87
     },
     {
       "rank": 8,
@@ -164,7 +164,7 @@
       "avg_delivery_time_min": 42.91,
       "avg_restaurant_rating": 4.63,
       "on_time_rate_pct": 46.15,
-      "composite_score": 71.56
+      "composite_score": 71.6
     },
     {
       "rank": 9,
@@ -176,7 +176,7 @@
       "avg_delivery_time_min": 43.23,
       "avg_restaurant_rating": 4.45,
       "on_time_rate_pct": 51.38,
-      "composite_score": 71.27
+      "composite_score": 71.31
     },
     {
       "rank": 10,
@@ -188,65 +188,65 @@
       "avg_delivery_time_min": 42.48,
       "avg_restaurant_rating": 4.42,
       "on_time_rate_pct": 51.27,
-      "composite_score": 71.09
+      "composite_score": 71.13
     }
   ],
   "delay_causes_summary": [
     {
       "primary_delay_cause": "Traffic Congestion",
       "delayed_orders": 1544,
-      "share_of_delays_pct": 49.68,
       "avg_delivery_time_min": 53.36,
       "avg_prep_time_min": 15.71,
-      "avg_distance_km": 5.45
+      "avg_distance_km": 5.45,
+      "share_of_delays_pct": 49.68
     },
     {
       "primary_delay_cause": "Severe Weather",
       "delayed_orders": 1142,
-      "share_of_delays_pct": 36.74,
       "avg_delivery_time_min": 53.78,
       "avg_prep_time_min": 15.15,
-      "avg_distance_km": 5.54
+      "avg_distance_km": 5.54,
+      "share_of_delays_pct": 36.74
     },
     {
       "primary_delay_cause": "Batched Deliveries",
       "delayed_orders": 143,
-      "share_of_delays_pct": 4.6,
       "avg_delivery_time_min": 52.62,
       "avg_prep_time_min": 16.24,
-      "avg_distance_km": 5.68
+      "avg_distance_km": 5.68,
+      "share_of_delays_pct": 4.6
     },
     {
       "primary_delay_cause": "Kitchen Prep Delay",
       "delayed_orders": 112,
-      "share_of_delays_pct": 3.6,
       "avg_delivery_time_min": 49.31,
       "avg_prep_time_min": 19.88,
-      "avg_distance_km": 6.15
+      "avg_distance_km": 6.15,
+      "share_of_delays_pct": 3.6
     },
     {
       "primary_delay_cause": "Long Distance",
       "delayed_orders": 82,
-      "share_of_delays_pct": 2.64,
       "avg_delivery_time_min": 57.94,
       "avg_prep_time_min": 14.24,
-      "avg_distance_km": 12.99
+      "avg_distance_km": 12.99,
+      "share_of_delays_pct": 2.64
     },
     {
       "primary_delay_cause": "Peak Hour Load",
       "delayed_orders": 52,
-      "share_of_delays_pct": 1.67,
       "avg_delivery_time_min": 65.71,
       "avg_prep_time_min": 13.36,
-      "avg_distance_km": 6.82
+      "avg_distance_km": 6.82,
+      "share_of_delays_pct": 1.67
     },
     {
       "primary_delay_cause": "Operational / Other",
       "delayed_orders": 33,
-      "share_of_delays_pct": 1.06,
       "avg_delivery_time_min": 73.57,
       "avg_prep_time_min": 12.96,
-      "avg_distance_km": 6.81
+      "avg_distance_km": 6.81,
+      "share_of_delays_pct": 1.06
     }
   ],
   "weather_impact": [
@@ -271,7 +271,7 @@
     {
       "weather_condition": "Cloudy",
       "orders": 1470,
-      "avg_delivery_time_min": 41,
+      "avg_delivery_time_min": 41.0,
       "delayed_rate_pct": 45.85
     },
     {
