@@ -73,3 +73,20 @@ Run the scripts in order in **Oracle SQL Developer** or **SQL*Plus**:
 
 ### 3. Power BI Dashboard
 Follow [`powerbi/powerbi_implementation_guide.md`](powerbi/powerbi_implementation_guide.md) to connect to your Oracle views (or `food_delivery_clean.csv`), import [`powerbi/theme_food_delivery.json`](powerbi/theme_food_delivery.json), add the measures from [`powerbi/dax_measures.dax`](powerbi/dax_measures.dax), and save `Food_Delivery_Analysis.pbix`.
+
+## Power BI Dashboard
+
+The interactive Power BI dashboard provides
+insights into food delivery operations.
+
+### Dashboard Features
+
+- Executive Overview
+- Restaurant Performance
+- Delivery Performance
+- Customer Analysis
+- Business Insights
+
+### Live Dashboard
+
+[View Power BI Dashboard](https://app.powerbi.com/links/CNWRz1fTtm?ctid=3ad87f0e-1f93-41bd-94f4-82c37d971c88&pbi_source=linkShare)
