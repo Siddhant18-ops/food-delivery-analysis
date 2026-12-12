@@ -90,3 +90,26 @@ insights into food delivery operations.
 ### Live Dashboard
 
 [View Power BI Dashboard](https://app.powerbi.com/links/CNWRz1fTtm?ctid=3ad87f0e-1f93-41bd-94f4-82c37d971c88&pbi_source=linkShare)
+
+## 📊 Power BI Dashboard – Output
+
+This project includes three interactive Power BI dashboard pages.
+
+### 1. Executive Overview
+
+The first page presents an overall summary of food delivery business performance.
+
+![Executive Overview](docs/screenshots/overview.png)
+
+### 2. Restaurant Rating Analysis
+
+The second page provides insights into restaurant ratings and performance.
+
+![Restaurant Rating Analysis](docs/screenshots/restaurant_rating.png)
+
+### 3. Delivery Delay Analysis
+
+The third page analyzes delivery delays and their contributing factors.
+
+![Delivery Delay Analysis](docs/screenshots/delay_causes.png)
+
