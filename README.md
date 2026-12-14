@@ -38,6 +38,9 @@ food-delivery-analysis/
 │   ├── insights_summary.md                  # Verified metrics, Top 10 list & recommendations
 │   ├── dq_metrics.json                      # Machine-readable DQ metrics
 │   └── verification_results.json            # Machine-readable KPI & verification outputs
+├── app.py                                   # Pure Python Flask dashboard (local & Vercel)
+├── requirements.txt                         # Python web dependency (Flask) for Vercel & local
+├── vercel.json                              # Vercel Python runtime config (routes to app.py)
 ├── .gitignore
 └── README.md
 ```
@@ -55,7 +58,19 @@ food-delivery-analysis/
 
 ## Quick Start
 
-### 1. Python Pipeline
+### 1. Run Pure Python Web Dashboard Locally (No SQL, Power BI, or JS/HTML/CSS files)
+```bash
+pip install -r requirements.txt
+python app.py
+```
+Then open **http://127.0.0.1:5000** in your browser to view KPIs, filter by City/Cuisine/Time Slot/Weather/Traffic, inspect Top 10 restaurants, view Delay Causes, check the 5-Restaurant Verification, and download CSV/JSON outputs.
+
+### 2. Deploy Directly on Vercel
+1. Push this repository to **GitHub**.
+2. Go to **vercel.com -> Add New Project -> Import** your GitHub repo.
+3. Keep default settings (`vercel.json` + `requirements.txt` automatically run `app.py`) and click **Deploy**.
+
+### 3. Python Data Pipeline (Optional Re-run)
 ```bash
 pip install -r python/requirements.txt
 python python/generate_dataset.py
@@ -73,46 +88,3 @@ Run the scripts in order in **Oracle SQL Developer** or **SQL*Plus**:
 
 ### 3. Power BI Dashboard
 Follow [`powerbi/powerbi_implementation_guide.md`](powerbi/powerbi_implementation_guide.md) to connect to your Oracle views (or `food_delivery_clean.csv`), import [`powerbi/theme_food_delivery.json`](powerbi/theme_food_delivery.json), add the measures from [`powerbi/dax_measures.dax`](powerbi/dax_measures.dax), and save `Food_Delivery_Analysis.pbix`.
-
-## Power BI Dashboard
-
-The interactive Power BI dashboard provides
-insights into food delivery operations.
-
-### Dashboard Features
-
-- Executive Overview
-- Restaurant Performance
-- Delivery Performance
-- Customer Analysis
-- Business Insights
-
-### Live Dashboard
-
-[View Power BI Dashboard](https://app.powerbi.com/links/CNWRz1fTtm?ctid=3ad87f0e-1f93-41bd-94f4-82c37d971c88&pbi_source=linkShare)
-
-## 📊 Power BI Dashboard – Output
-
-This project includes three interactive Power BI dashboard pages.
-
-### 1. Executive Overview
-
-The first page presents an overall summary of food delivery business performance.
-
-![Executive Overview](docs/screenshots/overview.png)
-
-### 2. Restaurant Rating Analysis
-
-The second page provides insights into restaurant ratings and performance.
-
-![Restaurant Rating Analysis](docs/screenshots/restaurant_rating.png)
-
-### 3. Delivery Delay Analysis
-
-The third page analyzes delivery delays and their contributing factors.
-
-![Delivery Delay Analysis](docs/screenshots/delay_causes.png)
-  
-
-  thats all ................
-
